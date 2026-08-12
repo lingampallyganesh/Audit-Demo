@@ -1,0 +1,3 @@
+row_number,status,invoice_date,voucher_no,sales_account,other_account,product,uom,quantity,unit_rate,gross_amount,net_amount,issue_codes
+3,warning,02/04/2026,V002,Gold Sales Account - 22K,Sales,Gold Ornaments 22K,GRAMS,1.0,20000.0,20000.0,20600.0,"[""RATE_OUT_OF_RANGE""]"
+7,warning,06/04/2026,V006,Silver Sales Account,Sales,Silver Articles,GRAMS,100.0,180.0,18000.0,18540.0,"[""GROSS_WEIGHT_MISMATCH""]"

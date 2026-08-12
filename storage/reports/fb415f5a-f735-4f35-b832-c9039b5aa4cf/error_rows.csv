@@ -1,0 +1,7 @@
+row_number,status,invoice_date,voucher_no,sales_account,other_account,product,uom,quantity,unit_rate,gross_amount,net_amount,issue_codes
+2,error,01/04/2026,V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,2.0,9000.0,18000.0,18540.0,"[""DUPLICATE_ROW""]"
+4,error,03/04/2026,V003,Gold Sales Account - 14K,Sales,Gold Ornaments 18K,GRAMS,1.0,12000.0,12000.0,12360.0,"[""ACCOUNT_PRODUCT_MISMATCH""]"
+5,error,04/04/2026,V004,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,1.0,9000.0,8000.0,8240.0,"[""GROSS_AMOUNT_MISMATCH""]"
+6,error,05/04/2026,V005,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,1.0,9000.0,9000.0,9000.0,"[""NET_AMOUNT_MISMATCH""]"
+8,error,01/04/2026,V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,2.0,9000.0,18000.0,18540.0,"[""DUPLICATE_ROW""]"
+9,error,07/04/2026,V007,Gold Sales Account - 14K,Sales,Unknown Gold Product,GRAMS,1.0,9000.0,9000.0,9270.0,"[""ACCOUNT_PRODUCT_MISMATCH"", ""UNKNOWN_PRODUCT""]"

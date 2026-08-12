@@ -1,0 +1,1 @@
+"""HAA backend application package."""

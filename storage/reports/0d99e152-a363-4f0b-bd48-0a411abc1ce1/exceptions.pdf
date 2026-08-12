@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1024 >>
+stream
+BT
+/F1 7 Tf
+36 756 Td
+10 TL
+(HAA Audit Exception Report) Tj T*
+() Tj T*
+(Row | Status | Issue | Product | UOM | Quantity | Unit rate) Tj T*
+(2 | error | DUPLICATE_ROW | Gold Ornaments 14K | GRAMS | 2.0 | 9000.0) Tj T*
+(8 | error | DUPLICATE_ROW | Gold Ornaments 14K | GRAMS | 2.0 | 9000.0) Tj T*
+(2 | error | UNKNOWN_PRODUCT | Gold Ornaments 14K | GRAMS | 2.0 | 9000.0) Tj T*
+(3 | error | UNKNOWN_PRODUCT | Gold Ornaments 22K | GRAMS | 1.0 | 20000.0) Tj T*
+(4 | error | UNKNOWN_PRODUCT | Gold Ornaments 18K | GRAMS | 1.0 | 12000.0) Tj T*
+(5 | error | UNKNOWN_PRODUCT | Gold Ornaments 14K | GRAMS | 1.0 | 9000.0) Tj T*
+(6 | error | UNKNOWN_PRODUCT | Gold Ornaments 14K | GRAMS | 1.0 | 9000.0) Tj T*
+(7 | error | UNKNOWN_PRODUCT | Silver Articles | GRAMS | 100.0 | 180.0) Tj T*
+(8 | error | UNKNOWN_PRODUCT | Gold Ornaments 14K | GRAMS | 2.0 | 9000.0) Tj T*
+(9 | error | UNKNOWN_PRODUCT | Unknown Gold Product | GRAMS | 1.0 | 9000.0) Tj T*
+(10 | error | UNKNOWN_PRODUCT | Gold Ornaments Jadau | GRAMS | 1.0 | 15000.0) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000183 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1385
+%%EOF

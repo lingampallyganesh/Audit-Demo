@@ -1,0 +1,98 @@
+[
+  {
+    "audit_type": "goldSilver",
+    "sales_account": "Gold Sales Account – 14K",
+    "patterns": ["Gold Ornaments 14K"]
+  },
+  {
+    "audit_type": "goldSilver",
+    "sales_account": "Gold Sales Account – 18K",
+    "patterns": ["Gold Ornaments 18K", "Customer Gold Ornaments 18K"]
+  },
+  {
+    "audit_type": "goldSilver",
+    "sales_account": "Gold Sales Account – 22K",
+    "patterns": ["Gold Ornaments 22K", "Customer Gold Ornaments 22K"]
+  },
+  {
+    "audit_type": "special",
+    "sales_account": "Gold Sales Account – 22K",
+    "patterns": ["Black Beads", "Dori", "Lac", "Wax, Dori Etc", "Wax Dori Etc", "Kundan", "Nail"]
+  },
+  {
+    "audit_type": "goldSilver",
+    "sales_account": "Gold Sales Account – Jadau",
+    "patterns": ["Gold Ornaments Jadau"]
+  },
+  {
+    "audit_type": "goldSilver",
+    "sales_account": "Gold Sales Account – 24K",
+    "patterns": ["Standard Gold 24K"]
+  },
+  {
+    "audit_type": "goldSilver",
+    "sales_account": "Silver Sales Account",
+    "patterns": ["Silver Articles"]
+  },
+  {
+    "audit_type": "diamondPolki",
+    "sales_account": "Jewel Sales Account – Diamonds",
+    "patterns": [
+      "Chakri",
+      "Customer Diamonds",
+      "Customer Flat Polki",
+      "DI. RA <number>",
+      "DI. RC <number>",
+      "SD DI. <number>",
+      "SD DI. MIX",
+      "Diamonds Loose DI. RA <number>",
+      "Diamonds Loose DI. SD <number>",
+      "Diamonds Loose SD DI. MIX",
+      "Flat Polki FP <number>",
+      "Polki A",
+      "DI. Beads / 1 / 2 / 3",
+      "DI. RC 3 / 4 / 18 / 20"
+    ]
+  },
+  {
+    "audit_type": "gemstones",
+    "sales_account": "Jewels Sales Account – Color Stones",
+    "patterns": [
+      "Customer Stones",
+      "Precious Stones JOS <number>",
+      "Precious Stones Loose JOS <number>",
+      "Semi Precious JSP <number>",
+      "Synthetic JSY <number>",
+      "Synthetic SYN 100",
+      "Synthetic SYN 300",
+      "Syth​etic JSY 300"
+    ]
+  },
+  {
+    "audit_type": "gemstones",
+    "sales_account": "Jewels Sales Account – Emeralds",
+    "patterns": [
+      "Customer Emeralds",
+      "Emeralds JEM <number>",
+      "Emeralds JEM Loose <number>",
+      "Emeralds JEM MIX",
+      "Emeralds JEM 5900"
+    ]
+  },
+  {
+    "audit_type": "gemstones",
+    "sales_account": "Jewels Sales Account – Pearls",
+    "patterns": ["Customer Pearls", "Pearls JPS <number>"]
+  },
+  {
+    "audit_type": "gemstones",
+    "sales_account": "Jewels Sales Account – Rubies",
+    "patterns": [
+      "Customer Rubies",
+      "Rubies JRU <number>",
+      "Rubies JRU Loose <number>",
+      "Rubies JRU MIX",
+      "Rubies JRU 7700"
+    ]
+  }
+]

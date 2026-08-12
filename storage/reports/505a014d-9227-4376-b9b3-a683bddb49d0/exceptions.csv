@@ -1,0 +1,10 @@
+row_number,severity,issue_code,message,voucher_no,sales_account,other_account,product,uom,invoice_date,quantity,unit_rate,expected_min_rate,expected_max_rate
+2,error,DUPLICATE_ROW,"Duplicate invoice date, voucher number, and product combination detected.",V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,01/04/2026,2.0,9000.0,,
+8,error,DUPLICATE_ROW,"Duplicate invoice date, voucher number, and product combination detected.",V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,01/04/2026,2.0,9000.0,,
+3,warning,RATE_OUT_OF_RANGE,Unit rate is above the configured maximum allowed rate.,V002,Gold Sales Account - 22K,Sales,Gold Ornaments 22K,GRAMS,02/04/2026,1.0,20000.0,12325.0,17250.0
+4,error,ACCOUNT_PRODUCT_MISMATCH,Product is not allowed for the provided sales account according to the master mapping.,V003,Gold Sales Account - 14K,Sales,Gold Ornaments 18K,GRAMS,03/04/2026,1.0,12000.0,10030.0,13800.0
+5,error,GROSS_AMOUNT_MISMATCH,Quantity multiplied by unit rate does not match gross amount.,V004,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,04/04/2026,1.0,9000.0,7429.0,11500.0
+6,error,NET_AMOUNT_MISMATCH,Gross amount plus tax does not match the net amount.,V005,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,05/04/2026,1.0,9000.0,7429.0,11500.0
+7,warning,GROSS_WEIGHT_MISMATCH,Manual gross weight and auto gross weight differ beyond tolerance.,V006,Silver Sales Account,Sales,Silver Articles,GRAMS,06/04/2026,100.0,180.0,144.5,230.0
+9,error,ACCOUNT_PRODUCT_MISMATCH,Product is not allowed for the provided sales account according to the master mapping.,V007,Gold Sales Account - 14K,Sales,Unknown Gold Product,GRAMS,07/04/2026,1.0,9000.0,,
+9,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V007,Gold Sales Account - 14K,Sales,Unknown Gold Product,GRAMS,07/04/2026,1.0,9000.0,,

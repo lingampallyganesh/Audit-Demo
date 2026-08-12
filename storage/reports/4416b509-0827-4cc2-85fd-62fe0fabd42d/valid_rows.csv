@@ -1,0 +1,2 @@
+row_number,status,invoice_date,voucher_no,sales_account,other_account,product,uom,quantity,unit_rate,gross_amount,net_amount,issue_codes
+10,valid,08/04/2026,V008,Gold Sales Account - Jadau,Sales,Gold Ornaments Jadau,GRAMS,1.0,15000.0,15000.0,15450.0,[]

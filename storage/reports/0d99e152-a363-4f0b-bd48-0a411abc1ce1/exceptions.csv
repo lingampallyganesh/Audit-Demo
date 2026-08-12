@@ -1,0 +1,12 @@
+row_number,severity,issue_code,message,voucher_no,sales_account,other_account,product,uom,invoice_date,quantity,unit_rate,expected_min_rate,expected_max_rate
+2,error,DUPLICATE_ROW,"Duplicate invoice date, voucher number, and product combination detected.",V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,01/04/2026,2.0,9000.0,,
+8,error,DUPLICATE_ROW,"Duplicate invoice date, voucher number, and product combination detected.",V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,01/04/2026,2.0,9000.0,,
+2,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,01/04/2026,2.0,9000.0,,
+3,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V002,Gold Sales Account - 22K,Sales,Gold Ornaments 22K,GRAMS,02/04/2026,1.0,20000.0,,
+4,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V003,Gold Sales Account - 14K,Sales,Gold Ornaments 18K,GRAMS,03/04/2026,1.0,12000.0,,
+5,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V004,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,04/04/2026,1.0,9000.0,,
+6,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V005,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,05/04/2026,1.0,9000.0,,
+7,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V006,Silver Sales Account,Sales,Silver Articles,GRAMS,06/04/2026,100.0,180.0,,
+8,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V001,Gold Sales Account - 14K,Sales,Gold Ornaments 14K,GRAMS,01/04/2026,2.0,9000.0,,
+9,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V007,Gold Sales Account - 14K,Sales,Unknown Gold Product,GRAMS,07/04/2026,1.0,9000.0,,
+10,error,UNKNOWN_PRODUCT,No configured rate master was found for this product.,V008,Gold Sales Account - Jadau,Sales,Gold Ornaments Jadau,GRAMS,08/04/2026,1.0,15000.0,,
