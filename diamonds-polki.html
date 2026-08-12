@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Diamonds & Polki - HAA Enterprise Audit Suite</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-top">
+
+            <div class="logo">
+                <h2>HAA</h2>
+                <p>ENTERPRISE AUDIT SUITE</p>
+            </div>
+
+            <button
+                class="sidebar-toggle"
+                id="sidebarToggle"
+            >
+                ‹
+            </button>
+
+        </div>
+
+
+        <nav class="nav-menu">
+
+            <a
+                href="index.html"
+                class="nav-item"
+            >
+                <span class="nav-icon">▦</span>
+                <span class="nav-text">Dashboard</span>
+            </a>
+
+
+            <div class="nav-group">
+
+                <div class="nav-section active-section">
+                    <span class="nav-icon">⚖</span>
+                    <span class="nav-text">Scrutiny</span>
+                    <span class="nav-arrow">⌃</span>
+                </div>
+
+
+                <div class="submenu">
+
+                    <div class="submenu-heading">
+                        <span class="nav-icon">▣</span>
+                        <span>Sales</span>
+                        <span class="nav-arrow">⌃</span>
+                    </div>
+
+                    <a href="index.html" class="nav-subitem">
+                        <span class="sub-icon">▤</span>
+                        <span>Rate and Ledger Audit</span>
+                    </a>
+
+
+                </div>
+
+            </div>
+
+            <div class="nav-group">
+
+                <div class="nav-section">
+                    <span class="nav-icon">💰</span>
+                    <span class="nav-text">Prices</span>
+                    <span class="nav-arrow">⌃</span>
+                </div>
+
+                <div class="submenu">
+
+                    <a href="gold-silver.html" class="nav-subitem">
+                        <span class="sub-icon">◉</span>
+                        <span>Gold & Silver</span>
+                    </a>
+
+                    <a href="diamonds-polki.html" class="nav-subitem active">
+                        <span class="sub-icon">◇</span>
+                        <span>Diamonds-Polki</span>
+                    </a>
+
+                    <a href="customer-products.html" class="nav-subitem">
+                        <span class="sub-icon">○</span>
+                        <span>Customer-Products</span>
+                    </a>
+
+                    <a href="gemstones.html" class="nav-subitem">
+                        <span class="sub-icon">◆</span>
+                        <span>Gemstones</span>
+                    </a>
+
+                    <a href="special.html" class="nav-subitem">
+                        <span class="sub-icon">✦</span>
+                        <span>Special</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+
+        <div class="sidebar-user">
+
+            <div class="sidebar-user-avatar">
+                AU
+            </div>
+
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <small>admin@audit.com</small>
+            </div>
+
+            <span class="user-menu-arrow">⌄</span>
+
+        </div>
+
+    </aside>
+
+
+    <div class="main-wrapper">
+
+        <header class="top-header">
+
+            <div class="mobile-menu-wrapper">
+
+                <button
+                    class="mobile-menu-button"
+                    id="mobileMenuButton"
+                >
+                    ☰
+                </button>
+
+                <h1>
+                    Diamonds & Polki
+                </h1>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="header-icon-button theme-button"
+                    id="themeButton"
+                >
+                    🌙
+                </button>
+
+                <button class="header-icon-button notification-button">
+                    🔔
+                    <span class="notification-count"></span>
+                </button>
+
+                <div class="top-user-profile">
+
+                    <div class="top-user-avatar">
+                        ♙
+                    </div>
+
+                    <span>
+                        Audit operator
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <main class="main-content">
+
+            <a
+                href="index.html"
+                class="back-button"
+            >
+                ← &nbsp; Back to audit
+            </a>
+
+
+            <div class="rates-page-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        RATES
+                    </span>
+
+                    <h2>
+                        Diamonds & Polki
+                    </h2>
+
+                    <p>
+                        Diamond and Polki rates use a +25% uplift
+                        followed by the configured ±15% validation range.
+                    </p>
+
+                </div>
+
+
+                <div class="last-saved">
+
+                    Last saved:
+                    <span id="lastSavedText">
+                        Not saved yet
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="success-message">
+
+                <span class="success-check">
+                    ✓
+                </span>
+
+                <span>
+                    <strong>
+                        Diamond & Polki rates.
+                    </strong>
+
+                    Update the rule-book values and save them.
+                </span>
+
+            </div>
+
+
+            <div class="rates-card">
+
+                <div class="rates-card-header">
+
+                    <div>
+
+                        <h3>
+                            Rule book ranges
+                        </h3>
+
+                        <p class="rates-rule-text">
+                            +25% uplift then ±15%.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="rates-table-wrapper">
+
+                    <table class="rates-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>PRODUCT</th>
+                                <th>MIN</th>
+                                <th>MAX</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+                                <td>DI. RA 10</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 10"
+                                        data-type="min"
+                                        value="10000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 10"
+                                        data-type="max"
+                                        value="15000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 15</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 15"
+                                        data-type="min"
+                                        value="15000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 15"
+                                        data-type="max"
+                                        value="20000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 20</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 20"
+                                        data-type="min"
+                                        value="20000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 20"
+                                        data-type="max"
+                                        value="25000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 25</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 25"
+                                        data-type="min"
+                                        value="25000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 25"
+                                        data-type="max"
+                                        value="30000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 30</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 30"
+                                        data-type="min"
+                                        value="30000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 30"
+                                        data-type="max"
+                                        value="35000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 35</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 35"
+                                        data-type="min"
+                                        value="35000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 35"
+                                        data-type="max"
+                                        value="40000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 40</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 40"
+                                        data-type="min"
+                                        value="40000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 40"
+                                        data-type="max"
+                                        value="45000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 45</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 45"
+                                        data-type="min"
+                                        value="45000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 45"
+                                        data-type="max"
+                                        value="50000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 50</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 50"
+                                        data-type="min"
+                                        value="50000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 50"
+                                        data-type="max"
+                                        value="60000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 60</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 60"
+                                        data-type="min"
+                                        value="60000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 60"
+                                        data-type="max"
+                                        value="70000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 70</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 70"
+                                        data-type="min"
+                                        value="70000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 70"
+                                        data-type="max"
+                                        value="80000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 80</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 80"
+                                        data-type="min"
+                                        value="80000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 80"
+                                        data-type="max"
+                                        value="90000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 90</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 90"
+                                        data-type="min"
+                                        value="90000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 90"
+                                        data-type="max"
+                                        value="100000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 100</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 100"
+                                        data-type="min"
+                                        value="100000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 100"
+                                        data-type="max"
+                                        value="110000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 110</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 110"
+                                        data-type="min"
+                                        value="110000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 110"
+                                        data-type="max"
+                                        value="120000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>DI. RA 120</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 120"
+                                        data-type="min"
+                                        value="120000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="DI. RA 120"
+                                        data-type="max"
+                                        value="130000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Chakri</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Chakri"
+                                        data-type="min"
+                                        value="1500"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Chakri"
+                                        data-type="max"
+                                        value="1500"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Flat Polki FP 1</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Flat Polki FP 1"
+                                        data-type="min"
+                                        value="5500"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Flat Polki FP 1"
+                                        data-type="max"
+                                        value="5500"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Flat Polki FP 2</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Flat Polki FP 2"
+                                        data-type="min"
+                                        value="7500"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Flat Polki FP 2"
+                                        data-type="max"
+                                        value="7500"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Flat Polki FP 3</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Flat Polki FP 3"
+                                        data-type="min"
+                                        value="10000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Flat Polki FP 3"
+                                        data-type="max"
+                                        value="10000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Polki A</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki A"
+                                        data-type="min"
+                                        value="2500"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki A"
+                                        data-type="max"
+                                        value="2500"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Polki B</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki B"
+                                        data-type="min"
+                                        value="4000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki B"
+                                        data-type="max"
+                                        value="4000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Polki C</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki C"
+                                        data-type="min"
+                                        value="6000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki C"
+                                        data-type="max"
+                                        value="6000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Polki D</td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki D"
+                                        data-type="min"
+                                        value="8000"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Polki D"
+                                        data-type="max"
+                                        value="8000"
+                                    >
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <div class="rates-footer">
+
+                    <button
+                        type="button"
+                        id="saveRatesBtn"
+                        class="save-rates-btn"
+                    >
+                        ✓ &nbsp; Save
+                    </button>
+
+                    <button
+                        type="button"
+                        id="reloadRatesBtn"
+                        class="reload-rates-btn"
+                    >
+                        ↻ &nbsp; Reload
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+
+<div id="toast" class="toast">
+
+    <span id="toastIcon">✓</span>
+
+    <span id="toastMessage">
+        Saved successfully
+    </span>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

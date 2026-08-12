@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Gemstones - HAA Enterprise Audit Suite</title>
+
+<link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+>
+
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div class="app-container">
+
+<aside class="sidebar" id="sidebar">
+
+<div class="sidebar-top">
+
+<div class="logo">
+<h2>HAA</h2>
+<p>ENTERPRISE AUDIT SUITE</p>
+</div>
+
+<button
+class="sidebar-toggle"
+id="sidebarToggle"
+>
+‹
+</button>
+
+</div>
+
+
+<nav class="nav-menu">
+
+<a href="index.html" class="nav-item">
+<span class="nav-icon">▦</span>
+<span class="nav-text">Dashboard</span>
+</a>
+
+
+<div class="nav-group">
+
+<div class="nav-section active-section">
+<span class="nav-icon">⚖</span>
+<span class="nav-text">Scrutiny</span>
+<span class="nav-arrow">⌃</span>
+</div>
+
+
+<div class="submenu">
+
+<a
+href="index.html"
+class="nav-subitem"
+>
+<span class="sub-icon">▤</span>
+<span>Rate and Ledger Audit</span>
+</a>
+
+
+            <div class="nav-group">
+
+                <div class="nav-section">
+                    <span class="nav-icon">💰</span>
+                    <span class="nav-text">Prices</span>
+                    <span class="nav-arrow">⌃</span>
+                </div>
+
+                <div class="submenu">
+
+                    <a href="gold-silver.html" class="nav-subitem">
+                        <span class="sub-icon">◉</span>
+                        <span>Gold & Silver</span>
+                    </a>
+
+                    <a href="diamonds-polki.html" class="nav-subitem">
+                        <span class="sub-icon">◇</span>
+                        <span>Diamonds-Polki</span>
+                    </a>
+
+                    <a href="customer-products.html" class="nav-subitem">
+                        <span class="sub-icon">○</span>
+                        <span>Customer-Products</span>
+                    </a>
+
+                    <a href="gemstones.html" class="nav-subitem active">
+                        <span class="sub-icon">◆</span>
+                        <span>Gemstones</span>
+                    </a>
+
+                    <a href="special.html" class="nav-subitem">
+                        <span class="sub-icon">✦</span>
+                        <span>Special</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+<div class="sidebar-user">
+
+<div class="sidebar-user-avatar">
+AU
+</div>
+
+<div class="sidebar-user-info">
+<strong>Admin User</strong>
+<small>admin@audit.com</small>
+</div>
+
+<span class="user-menu-arrow">⌄</span>
+
+</div>
+
+</aside>
+
+
+<div class="main-wrapper">
+
+<header class="top-header">
+
+<div class="mobile-menu-wrapper">
+
+<button
+class="mobile-menu-button"
+id="mobileMenuButton"
+>
+☰
+</button>
+
+<h1>
+Gemstones
+</h1>
+
+</div>
+
+
+<div class="header-actions">
+
+<button
+class="header-icon-button theme-button"
+id="themeButton"
+>
+🌙
+</button>
+
+<button class="header-icon-button notification-button">
+🔔
+<span class="notification-count"></span>
+</button>
+
+
+<div class="top-user-profile">
+
+<div class="top-user-avatar">
+♙
+</div>
+
+<span>
+Audit operator
+</span>
+
+</div>
+
+</div>
+
+</header>
+
+
+<main class="main-content">
+
+<a
+href="index.html"
+class="back-button"
+>
+← &nbsp; Back to audit
+</a>
+
+
+<div class="rates-page-heading">
+
+<div>
+
+<span class="eyebrow">
+RATES
+</span>
+
+<h2>
+Gemstones
+</h2>
+
+<p>
+Gemstone rates use the slab value in the product name
+with a ±15% allowed validation range.
+</p>
+
+</div>
+
+
+<div class="last-saved">
+
+Last saved:
+<span id="lastSavedText">
+Not saved yet
+</span>
+
+</div>
+
+</div>
+
+
+<div class="success-message">
+
+<span class="success-check">
+✓
+</span>
+
+<span>
+<strong>
+Gemstone rates.
+</strong>
+
+Update the configured gemstone slabs and save them.
+</span>
+
+</div>
+
+
+<div class="rates-card">
+
+<div class="rates-card-header">
+
+<h3>
+Rule book ranges
+</h3>
+
+<p class="rates-rule-text">
+Slab ±15%
+</p>
+
+</div>
+
+
+<div class="rates-table-wrapper">
+
+<table class="rates-table">
+
+<thead>
+
+<tr>
+
+<th>
+PRODUCT
+</th>
+
+<th>
+MIN
+</th>
+
+<th>
+MAX
+</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<!-- PRECIOUS STONES -->
+
+<tr>
+<td>Precious Stones JOS 50</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 50"
+data-type="min"
+value="50"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 50"
+data-type="max"
+value="50"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Precious Stones JOS 100</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 100"
+data-type="min"
+value="100"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 100"
+data-type="max"
+value="100"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Precious Stones JOS 500</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 500"
+data-type="min"
+value="500"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 500"
+data-type="max"
+value="500"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Precious Stones JOS 1000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 1000"
+data-type="min"
+value="1000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 1000"
+data-type="max"
+value="1000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Precious Stones JOS 5000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 5000"
+data-type="min"
+value="5000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Precious Stones JOS 5000"
+data-type="max"
+value="5000"
+>
+</td>
+</tr>
+
+
+<!-- SEMI PRECIOUS -->
+
+<tr>
+<td>Semi Precious JSP 50</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 50"
+data-type="min"
+value="50"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 50"
+data-type="max"
+value="50"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Semi Precious JSP 100</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 100"
+data-type="min"
+value="100"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 100"
+data-type="max"
+value="100"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Semi Precious JSP 500</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 500"
+data-type="min"
+value="500"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 500"
+data-type="max"
+value="500"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Semi Precious JSP 1000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 1000"
+data-type="min"
+value="1000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Semi Precious JSP 1000"
+data-type="max"
+value="1000"
+>
+</td>
+</tr>
+
+
+<!-- SYNTHETIC -->
+
+<tr>
+<td>Synthetic JSY 100</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Synthetic JSY 100"
+data-type="min"
+value="100"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Synthetic JSY 100"
+data-type="max"
+value="100"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Synthetic JSY 150</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Synthetic JSY 150"
+data-type="min"
+value="150"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Synthetic JSY 150"
+data-type="max"
+value="150"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Synthetic JSY 300</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Synthetic JSY 300"
+data-type="min"
+value="300"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Synthetic JSY 300"
+data-type="max"
+value="300"
+>
+</td>
+</tr>
+
+
+<!-- EMERALDS -->
+
+<tr>
+<td>Emeralds JEM 50</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 50"
+data-type="min"
+value="50"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 50"
+data-type="max"
+value="50"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Emeralds JEM 100</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 100"
+data-type="min"
+value="100"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 100"
+data-type="max"
+value="100"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Emeralds JEM 500</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 500"
+data-type="min"
+value="500"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 500"
+data-type="max"
+value="500"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Emeralds JEM 1000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 1000"
+data-type="min"
+value="1000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 1000"
+data-type="max"
+value="1000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Emeralds JEM 10000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 10000"
+data-type="min"
+value="10000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM 10000"
+data-type="max"
+value="10000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Emeralds JEM Loose</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM Loose"
+data-type="min"
+value="22000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Emeralds JEM Loose"
+data-type="max"
+value="22000"
+>
+</td>
+</tr>
+
+
+<!-- PEARLS -->
+
+<tr>
+<td>Pearls JPS 50</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 50"
+data-type="min"
+value="50"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 50"
+data-type="max"
+value="50"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Pearls JPS 100</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 100"
+data-type="min"
+value="100"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 100"
+data-type="max"
+value="100"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Pearls JPS 500</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 500"
+data-type="min"
+value="500"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 500"
+data-type="max"
+value="500"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Pearls JPS 1000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 1000"
+data-type="min"
+value="1000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 1000"
+data-type="max"
+value="1000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Pearls JPS 5000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 5000"
+data-type="min"
+value="5000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 5000"
+data-type="max"
+value="5000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Pearls JPS 33000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 33000"
+data-type="min"
+value="33000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Pearls JPS 33000"
+data-type="max"
+value="33000"
+>
+</td>
+</tr>
+
+
+<!-- RUBIES -->
+
+<tr>
+<td>Rubies JRU 50</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 50"
+data-type="min"
+value="50"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 50"
+data-type="max"
+value="50"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Rubies JRU 100</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 100"
+data-type="min"
+value="100"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 100"
+data-type="max"
+value="100"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Rubies JRU 500</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 500"
+data-type="min"
+value="500"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 500"
+data-type="max"
+value="500"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Rubies JRU 1000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 1000"
+data-type="min"
+value="1000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 1000"
+data-type="max"
+value="1000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Rubies JRU 5000</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 5000"
+data-type="min"
+value="5000"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU 5000"
+data-type="max"
+value="5000"
+>
+</td>
+</tr>
+
+
+<tr>
+<td>Rubies JRU Loose</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU Loose"
+data-type="min"
+value="33500"
+>
+</td>
+
+<td>
+<input
+type="number"
+class="rate-input"
+data-product="Rubies JRU Loose"
+data-type="max"
+value="33500"
+>
+</td>
+</tr>
+
+
+</tbody>
+
+</table>
+
+</div>
+
+
+<div class="rates-footer">
+
+<button
+type="button"
+id="saveRatesBtn"
+class="save-rates-btn"
+>
+✓ &nbsp; Save
+</button>
+
+<button
+type="button"
+id="reloadRatesBtn"
+class="reload-rates-btn"
+>
+↻ &nbsp; Reload
+</button>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+</div>
+
+
+<div
+id="toast"
+class="toast"
+>
+
+<span id="toastIcon">✓</span>
+
+<span id="toastMessage">
+Saved successfully
+</span>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

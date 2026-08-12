@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gold & Silver Rates - HAA Enterprise Audit Suite</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-top">
+
+            <div class="logo">
+                <h2>HAA</h2>
+                <p>ENTERPRISE AUDIT SUITE</p>
+            </div>
+
+            <button
+                class="sidebar-toggle"
+                id="sidebarToggle"
+            >
+                ‹
+            </button>
+
+        </div>
+
+
+        <nav class="nav-menu">
+
+            <a href="index.html" class="nav-item">
+                <span class="nav-icon">▦</span>
+                <span class="nav-text">Dashboard</span>
+            </a>
+
+
+            <div class="nav-group">
+
+                <div class="nav-section active-section">
+                    <span class="nav-icon">⚖</span>
+                    <span class="nav-text">Scrutiny</span>
+                    <span class="nav-arrow">⌃</span>
+                </div>
+
+
+                <div class="submenu">
+
+                    <div class="submenu-heading">
+                        <span class="nav-icon">▣</span>
+                        <span>Sales</span>
+                        <span class="nav-arrow">⌃</span>
+                    </div>
+
+                    <a href="#" class="nav-subitem">
+                        <span class="sub-icon">▢</span>
+                        <span>ID Proof Audit</span>
+                    </a>
+
+                    <a href="#" class="nav-subitem">
+                        <span class="sub-icon">♙</span>
+                        <span>Gross Weight Audit</span>
+                    </a>
+
+                    <a href="index.html" class="nav-subitem">
+                        <span class="sub-icon">▤</span>
+                        <span>Rate and Ledger Audit</span>
+                    </a>
+
+                    <a href="#" class="nav-subitem">
+                        <span class="sub-icon">↶</span>
+                        <span>Sales Return Audit</span>
+                    </a>
+
+
+                    <a href="#" class="nav-subitem simple-item">
+                        <span class="sub-icon">🛒</span>
+                        <span>Purchase</span>
+                        <span class="nav-arrow">⌄</span>
+                    </a>
+
+                    <a href="#" class="nav-subitem simple-item">
+                        <span class="sub-icon">▣</span>
+                        <span>TDS Audit</span>
+                        <span class="nav-arrow">⌄</span>
+                    </a>
+
+                    <a href="#" class="nav-subitem simple-item">
+                        <span class="sub-icon">▣</span>
+                        <span>Cash</span>
+                    </a>
+
+                    <a href="#" class="nav-subitem simple-item">
+                        <span class="sub-icon">▥</span>
+                        <span>Negative Bank</span>
+                    </a>
+
+                    <a href="#" class="nav-subitem simple-item">
+                        <span class="sub-icon">▦</span>
+                        <span>Section 44AB</span>
+                    </a>
+
+
+                    <a href="#" class="nav-subitem simple-item">
+                        <span class="sub-icon">◇</span>
+                        <span>Rate Master</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="nav-group">
+
+                <div class="nav-section">
+                    <span class="nav-icon">💰</span>
+                    <span class="nav-text">Prices</span>
+                    <span class="nav-arrow">⌃</span>
+                </div>
+
+                <div class="submenu">
+
+                    <a href="gold-silver.html" class="nav-subitem active">
+                        <span class="sub-icon">◉</span>
+                        <span>Gold & Silver</span>
+                    </a>
+
+                    <a href="diamonds-polki.html" class="nav-subitem">
+                        <span class="sub-icon">◇</span>
+                        <span>Diamonds-Polki</span>
+                    </a>
+
+                    <a href="customer-products.html" class="nav-subitem">
+                        <span class="sub-icon">○</span>
+                        <span>Customer-Products</span>
+                    </a>
+
+                    <a href="gemstones.html" class="nav-subitem">
+                        <span class="sub-icon">◆</span>
+                        <span>Gemstones</span>
+                    </a>
+
+                    <a href="special.html" class="nav-subitem">
+                        <span class="sub-icon">✦</span>
+                        <span>Special</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+
+        <div class="sidebar-user">
+
+            <div class="sidebar-user-avatar">
+                AU
+            </div>
+
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <small>admin@audit.com</small>
+            </div>
+
+            <span class="user-menu-arrow">⌄</span>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <div class="main-wrapper">
+
+        <header class="top-header">
+
+            <div class="mobile-menu-wrapper">
+
+                <button
+                    class="mobile-menu-button"
+                    id="mobileMenuButton"
+                >
+                    ☰
+                </button>
+
+                <h1>
+                    Gold & Silver Rates
+                </h1>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="header-icon-button theme-button"
+                    id="themeButton"
+                >
+                    🌙
+                </button>
+
+                <button
+                    class="header-icon-button notification-button"
+                >
+                    🔔
+
+                    <span class="notification-count"></span>
+                </button>
+
+                <div class="top-user-profile">
+
+                    <div class="top-user-avatar">
+                        ♙
+                    </div>
+
+                    <span>
+                        Audit operator
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <main class="main-content">
+
+            <!-- BACK -->
+            <a
+                href="index.html"
+                class="back-button"
+            >
+                ← &nbsp; Back to audit
+            </a>
+
+
+            <!-- PAGE HEADING -->
+            <div class="rates-page-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        RATES
+                    </span>
+
+                    <h2>
+                        Gold & Silver Rates
+                    </h2>
+
+                    <p>
+                        Enter min and max unit rates for gold
+                        and silver products. Sales audit compares
+                        invoice unit rate only after −15% on min
+                        and +15% on max.
+                    </p>
+
+                </div>
+
+
+                <div class="last-saved">
+
+                    Last saved:
+                    <span id="lastSavedText">
+                        Not saved yet
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUCCESS MESSAGE -->
+            <div class="success-message">
+
+                <span class="success-check">
+                    ✓
+                </span>
+
+                <span>
+                    <strong>
+                        Gold & silver rates saved.
+                    </strong>
+
+                    You can return to the audit and run validation.
+                </span>
+
+            </div>
+
+
+            <!-- RATE CARD -->
+            <div class="rates-card">
+
+                <div class="rates-card-header">
+
+                    <div>
+                        <h3>
+                            Rule book ranges
+                        </h3>
+
+                        <p class="rates-rule-text">
+                            Metals use base rate ±15%.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="rates-table-wrapper">
+
+                    <table class="rates-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>PRODUCT</th>
+                                <th>MIN</th>
+                                <th>MAX</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+                                <td>Gold Ornaments 14K</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments 14K"
+                                        data-type="min"
+                                        value="8740"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments 14K"
+                                        data-type="max"
+                                        value="10000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Gold Ornaments 18K</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments 18K"
+                                        data-type="min"
+                                        value="11800"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments 18K"
+                                        data-type="max"
+                                        value="12000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Customer Gold Ornaments 18K</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Customer Gold Ornaments 18K"
+                                        data-type="min"
+                                        value="11800"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Customer Gold Ornaments 18K"
+                                        data-type="max"
+                                        value="12000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Customer Gold Ornaments 22K</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Customer Gold Ornaments 22K"
+                                        data-type="min"
+                                        value="14500"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Customer Gold Ornaments 22K"
+                                        data-type="max"
+                                        value="15000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Gold Ornaments 22K</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments 22K"
+                                        data-type="min"
+                                        value="14500"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments 22K"
+                                        data-type="max"
+                                        value="15000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Gold Ornaments Jadau</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments Jadau"
+                                        data-type="min"
+                                        value="14500"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Gold Ornaments Jadau"
+                                        data-type="max"
+                                        value="14999"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Standard Gold 24K</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Standard Gold 24K"
+                                        data-type="min"
+                                        value="15700"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Standard Gold 24K"
+                                        data-type="max"
+                                        value="16000"
+                                    >
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Silver articles</td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Silver articles"
+                                        data-type="min"
+                                        value="170"
+                                    >
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        class="rate-input"
+                                        data-product="Silver articles"
+                                        data-type="max"
+                                        value="200"
+                                    >
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <div class="rates-footer">
+
+                    <button
+                        type="button"
+                        id="saveRatesBtn"
+                        class="save-rates-btn"
+                    >
+                        ✓ &nbsp; Save
+                    </button>
+
+                    <button
+                        type="button"
+                        id="reloadRatesBtn"
+                        class="reload-rates-btn"
+                    >
+                        ↻ &nbsp; Reload
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+
+<!-- TOAST -->
+<div
+    id="toast"
+    class="toast"
+>
+    <span id="toastIcon">✓</span>
+
+    <span id="toastMessage">
+        Saved successfully
+    </span>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
